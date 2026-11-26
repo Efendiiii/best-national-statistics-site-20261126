@@ -1,8 +1,8 @@
 # DataNusa — Portal Statistik Nasional Indonesia
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![make.fun entry](https://img.shields.io/badge/make.fun-best--national--statistics--site-blue)
-![Node >= 22.18](https://img.shields.io/badge/node-%3E%3D22.18-green)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/Efendiiii/best-national-statistics-site-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/Efendiiii/best-national-statistics-site-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 A static, offline national statistics site for Indonesia, built for the
 [make.fun competition "Make the best national statistics site"](https://make.fun/c/best-national-statistics-site-20261126-0539)
@@ -62,3 +62,7 @@ national total.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4fxfm1jz&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
